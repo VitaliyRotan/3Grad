@@ -230,6 +230,15 @@ const elements=record.querySelectorAll('.t1370 [data-vibeblock-anchor]');const a
       box-shadow: inset 0 0 0 2px var(--ppl-accent-soft);
     }
 
+    /* Портреты только для участников, у которых есть исходные фотографии. */
+    .vb-ppl-team__portrait {
+      display: block;
+      width: 100%;
+      aspect-ratio: 1 / 1;
+      object-fit: cover;
+      object-position: center 30%;
+    }
+
     .vb-ppl-team__card-index {
       font-family: var(--t-headline-font);
       font-size: 11px;
@@ -468,12 +477,14 @@ const elements=record.querySelectorAll('.t1370 [data-vibeblock-anchor]');const a
         {
           group: 'initiators',
           name: 'Кузьмичева Нина Валерьевна',
+          photo: '../static.tildacdn.com/tila6132-3464-4439-a565-306335356165/d9eae51d-bd44-4297-8.jpg',
           role: 'Основатель «Фермерский курорт Богдарня», учредитель ООО «Рождество», президент Ассоциации «Золотое кольцо»',
           text: 'Инициатор и вдохновитель проекта «Фермерский курорт Богдарня». Учредитель ООО «Рождество» — компании, которая выращивает молочную продукцию и развивает агротуризм во Владимирской области. Президент Ассоциации организаций и специалистов по сохранению культурного наследия, развитию инфраструктуры и туризма городов и поселений «Золотое кольцо».'
         },
         {
           group: 'initiators',
           name: 'Кописки Джон Максвелл',
+          photo: '../static.tildacdn.com/tila3864-6461-4436-b963-356338353738/5fc8c8ad15e9f961bf0a.jpg',
           role: 'Русский англичанин, основатель молочного хозяйства ООО «Рождество», автопутешественник-блогер',
           text: 'Сооснователь «Фермерский курорт Богдарня» и молочного хозяйства ООО «Рождество». Известен как автопутешественник и блогер, рассказывающий о русской глубинке и фермерских хозяйствах. Его опыт и взгляд соединяют европейский подход к фермерству с российской землёй.'
         },
@@ -492,6 +503,7 @@ const elements=record.querySelectorAll('.t1370 [data-vibeblock-anchor]');const a
         {
           group: 'experts',
           name: 'Пустотин Виктор Владимирович',
+          photo: '../static.tildacdn.com/tila3436-3364-4661-a538-313138393064/15c9e89e-d081-49ef-8.jpg',
           role: 'Руководитель проекта «Тройкаград. Свой дом — своя земля»',
           text: 'Эксперт в области малоэтажного строительства и обустройства загородной жизни. Руководитель проекта «Тройкаград. Свой дом — своя земля», посвящённого развитию индивидуального домостроения и земельного хозяйства.'
         },
@@ -590,6 +602,16 @@ const elements=record.querySelectorAll('.t1370 [data-vibeblock-anchor]');const a
           '<p class="vb-ppl-team__card-index">' + pad2(idx + 1) + ' / ' + groupDigits[person.group] + '</p>' +
           '<h4 class="vb-ppl-team__name">' + person.name + '</h4>' +
           '<p class="vb-ppl-team__role">' + shortRole(person.role) + '</p>';
+
+        if (person.photo) {
+          var portrait = document.createElement('img');
+          portrait.className = 'vb-ppl-team__portrait';
+          portrait.src = person.photo;
+          portrait.alt = person.name;
+          portrait.loading = 'lazy';
+          portrait.decoding = 'async';
+          btn.insertBefore(portrait, btn.firstChild);
+        }
 
         return btn;
       }
