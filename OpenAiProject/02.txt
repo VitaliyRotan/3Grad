@@ -1,0 +1,43 @@
+I'll start by listing everything found in old3Grad\3Grad as requested, then rebuild strictly from those sources.
+
+Найдено в old3Grad\3Grad: 49 HTML-страниц (из них содержательных: index.html в корне и troykagrad.ru/, page409806609.html, page335351409.html, page335262909.html, page370984109.html, politika.html, oferta.html, 2 публикации tpost/, widestudio.ru/.../bogdarnya/...; остальные — технические заглушки Tilda по 574 байта) и 79 изображений (логотип __1.png, схема 0d42cc5a-...jpg, 8 портретов команды, фотографии territорий/новостей, логотипы партнёров 5.svg, 6.png, 7.png, 8.png, 10.png, 12.png, 13.png, 17.svg, logo_green.svg, Logotype_NIFI_color.png, ICE_UNITY_logotype_h.png, PHtKE3JRvdg7Uvl2_5Y_.jpg, а также миниатёры thb.tildacdn.com/-/resize* и иконки lib/tildaicon).
+
+Ниже полный список файлов, затем пересборка строго из этих исходников.
+
+Исходники разобраны: основой для дословных текстов служит troykagrad.ru/index.html, для людей — данные из page409806609.html (14 персон с полными биографиями) и page335351409.html (8 реальных портретов с перепутанными alt), для схемы — page335262909.html, для новостей — оба tpost. Пересобираю сайт с оригинальной палитрой (синий #003090, красный #C82037) и только оригинальными изображениями.
+
+Полный список файлов в локальной копии B:\OpenAiProject\old3Grad\3Grad (49 HTML и 79 изображений), а затем — итог пересборки.
+
+HTML-страницы (49)
+
+Содержательные (18):
+
+- index.html
+- troykagrad.ru/index.html — главная, основной источник дословных текстов
+- troykagrad.ru/main.html — запрещён как текстовый источник; использован только для файлов изображений
+- troykagrad.ru/page409806609.html — 14 персон с биографиями (var people)
+- troykagrad.ru/page335351409.html — 8 реальных портретов, должности, перепутанные alt
+- troykagrad.ru/page370984109.html, troykagrad.ru/page335262909.html — схема кооперации
+- troykagrad.ru/oferta.html, troykagrad.ru/politika.html
+- troykagrad.ru/tpost/gz4l81gnb1-troikagrad-kak-pilotnii-proekt-novoi-dem.html, …5b39.html
+- troykagrad.ru/tpost/jkn2b3bda1-istoricheskoe-soglashenie-podpisano-v-ra.html, …5b39.html
+- troykagrad.ru/tpost/accessor.html, troykagrad.ru/tpost/-/paint/index.html
+- widestudio.ru/wp-content/uploads/2025/bogdarnya/7465147763352.html
+- www.google.com/recaptcha/api2/index.html, www.google.com/recaptcha/releases/tbQJ9eKDPgXn3mt5uira3Ok9/recaptcha__ru.html
+
+Технические заглушки Tilda (31, по 574 байта): troykagrad.ru/-/cover/index.html, -/empty/index.html, -/index.html, -/resizeb/index.html, c/index.html, hqdefault.html, lib/icons/index.html, lib/tildaicon/index.html, log-messages.simple.html, page/index.html, page370994309.html, payment/index.html, rtv/index.html, sddefault.html, static3.tildacdn.com/index.html, submitted/index.html, tild3163-6165-4531-b437-616562623533/flake.html, tild3331-6332-4132-b565-663737653932/rhomb2.html, tild3336-3766-4730-a266-626536316465/cross.html, tild3435-3031-4565-b439-323735306565/star.html, tild3435-3465-4165-b231-623435653462/heart.html, tild3834-3661-4635-b166-303739306635/arrow.html, tild3836-3733-4133-b431-346465373061/rhomb.html, tild6164-3166-4434-b265-613330313930/circle.html, tilda/cookieenabled/index.html, tilda/index.html, tilda/product/detail/index.html, tilda/readtime/index.html, tildafavicon.html, v0/index.html, v0/validator_wasm.html
+
+Изображения (79)
+
+Оригиналы static.tildacdn.com (58): ffb6456b-781b-40e8-9517-ffb5225e8bcd/imgfish.jpg; lib/icons/bullets/check5_thin.svg, lib/icons/button/widedownload_bold.svg; lib/tildaicon/30616531-6331-4262-b239-313933633239/15re_man.svg, 31356636-6365-4239-a238-323061343131/Tilda_Icons_30_system_sound.svg, 34313138-3432-4531-b432-623839666466/Tilda_Icons_30_system_settings.svg, 61373835-3230-4732-a566-663366353936/5ev_magic.svg, 62363039-3137-4230-a232-643165346162/6bs_sunbaths.svg, 63366338-3537-4664-b431-303039353764/Tilda_Icons_28_law_consulting.svg; tila3037-3639-4134-b733-373663393636/-/resize/504x/0d42cc5a-328f-4138-8.jpg, …/0d42cc5a-328f-4138-8.jpg; tila3064-6564-4939-a565-326561333132/photo-1569363301992-.jpg; tila3130-6566-4339-a132-323032376232/photo-1478061653917-.jpg; tila3238-3236-4532-a230-643732613863/photo-1567098406704-.jpg; tila3436-3364-4661-a538-313138393064/15c9e89e-d081-49ef-8.jpg; tila3864-6461-4436-b963-356338353738/5fc8c8ad15e9f961bf0a.jpg; tila3866-3230-4366-a563-653064656538/photo-1773946031026-.jpg; tila6132-3464-4439-a565-306335356165/d9eae51d-bd44-4297-8.jpg; tila6236-3330-4334-b330-376538366563/781edf9f-1725-46bb-9.jpg; tila6236-3761-4437-a530-323139623362/photo-1551295022-de5.jpg; tila6464-6362-4061-b430-343531353663/photo-1782900042737-.jpg; tila6631-3961-4139-b962-336433613338/__1.png (логотип); tild3035-6566-4230-b862-383166656531/k218chim00039.jpg; tild3062-3766-4465-b535-663331356438/AOYSkOG6fa5HVMB1RHYQ.jpg; tild3137-3961-4335-a432-383137396531/ICE_UNITY_logotype_h.png; tild3161-6630-4238-b435-653566643831/13.png; tild3231-6166-4236-b334-303938373532/1d341c47-688c-433c-8.jpg; tild3331-6537-4736-b336-613336316366/AOYSkOG6fa5HVMB1RHYQ.jpg; tild3431-3435-4531-b038-356231343932/P6110039_resized.jpg; tild3432-3761-4433-a433-326638616131/67c79c1c-75f4-4f94-a.jpg; tild3437-3131-4936-a463-306166656233/5.svg; tild3438-3133-4638-b163-643339636366/PHtKE3JRvdg7Uvl2_5Y_.jpg; tild3439-6666-4632-b736-313739343334/P6110078_resized.jpg; tild3466-6431-4233-b765-626265613235/6.png; tild3531-6638-4134-a437-666630353236/7.png; tild3532-6630-4331-b465-363038316266/0c35e529-e7fb-48d2-9.jpg; tild3737-3163-4265-a566-643532303764/logo_green.svg; tild3737-3738-4834-b237-396363356534/i_23.webp; tild3761-6136-4964-b139-306665326563/P6110146_resized.jpg; tild3761-6462-4235-b230-666634396338/db02e55a-ea3c-48b1-8.jpg; tild3837-3135-4464-b631-356437663837/00002.jpg; tild3837-6536-4366-a262-633034386666/12.png; tild3932-6561-4931-b135-363634656431/17.svg; tild3939-3732-4561-b130-623338663565/07ad1bb6-9e08-477e-9.jpg; tild3964-3264-4665-a338-663633316137/4c62a350-ce6b-49f5-a.jpg; tild3965-3466-4530-b831-653765383364/8.png; tild3965-6234-4566-a463-306465313232/10.png; tild6133-3934-4431-b161-333662383164/P6110047_resized.jpg; tild6163-3534-4537-b537-366265303262/6e272ffc-bac5-4593-b.jpg; tild6231-3666-4935-b132-356131623631/64a81879-b2e5-4d1e-9.jpg; tild6332-6435-4933-b334-623365653834/3fcd3fbe-8b33-4824-9.jpg; tild6334-3766-4564-b633-366232646465/P6110284_resized.jpg; tild6362-3336-4930-b662-366334393533/b02ebf5d-21e8-4db4-a.jpg; tild6461-6533-4564-b163-376562376237/Logotype_NIFI_color.png; tild6531-3030-4631-a139-386464373163/dc3fc33a-aaed-4ee4-9.jpg; tild6536-3033-4265-b231-643939353262/a15bfd8c-1cd8-416e-9.jpg; tild6537-3265-4335-b262-616633646630/caabc119-bd27-48a0-8.jpg; tild6566-3864-4437-b661-353662336363/____.png; tild6663-3232-4231-a332-306530373630/IMG_7317.JPG
+
+Прочие (21): backblue.gif, fade.gif; 12 миниатюр/пустышек thb.tildacdn.com/-/resize/… и -/empty/… для k218chim00039.jpg, ICE_UNITY_logotype_h.png, 13.png, AOYSkOG6fa5HVMB1RHYQ.jpg (2), PHtKE3JRvdg7Uvl2_5Y_.png, 6.png, 7.png, 0c35e529-e7fb-48d2-9.jpg, i_23.webp, db02e55a-ea3c-48b1-8.jpg, 00002.jpg, 12.png, 8.png, 10.png, Logotype_NIFI_color.png, ____.png; tila3037-…/-/empty/0d42cc5a-328f-4138-8.png
+
+Пересборка завершена
+
+Перезаписаны все 9 страниц (index.html, about.html, model.html, territories.html, programs.html, team.html, library.html, news.html, join.html) и CSS. Использованы только 49 оригинальных изображений из assets/img/ (скопированы из old3Grad\3Grad, инлайновые SVG, сгенерированные иллюстрации, logo-mark.svg, imgfish.jpg и технические иконки удалены).
+
+- Тексты — дословные из troykagrad.ru/index.html, page409806609.html, page335351409.html, page335262909.html и двух tpost/; правка «город/городской» применена только вне прямых цитат новостей (в news.html остались 2 цитаты «города-курорта»).
+- Команда — единый реестр из 19 человек без дублей (14 из page409806609.html + 5 из page335351409.html), с исправленными alt: d9eae51d… → Нина Кузьмичева, 5fc8c8ad… → Джон Кописки, 15c9e89e… → Виктор Пустотин; фильтры Инициаторы / Эксперты / Партнёры / Участники / Руководство.
+- Шапка — ровно 7 пунктов + кнопка «Стать частью».
+- Проверки: 0 битых src/href/якорей (включая CSS url()), 0 инлайновых SVG, node --check assets/js/main.js — OK; временные файлы _src, _extract.json, _idx.txt, _pages.txt, _extract_view.txt удалены, README.md обновлён. Папка old3Grad и 01.txt не затронуты.
